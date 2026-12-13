@@ -1,0 +1,21 @@
+{
+  "checkpoint": "checkpoint_299",
+  "ijepa_target_encoder": {
+    "knn_top1": 52.07643312101911,
+    "knn_top5": 89.14649681528662,
+    "linear_top1": 65.2484076433121,
+    "feature_std": 0.2422114759683609
+  },
+  "ijepa_context_encoder": {
+    "knn_top1": 52.968152866242036,
+    "knn_top5": 89.19745222929936,
+    "linear_top1": 65.4267515923567,
+    "feature_std": 0.237771674990654
+  },
+  "random_init": {
+    "knn_top1": 31.312101910828027,
+    "knn_top5": 75.51592356687898,
+    "linear_top1": 48.81528662420382,
+    "feature_std": 0.34380030632019043
+  }
+}

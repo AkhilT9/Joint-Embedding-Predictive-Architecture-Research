@@ -1,0 +1,9 @@
+{
+  "checkpoint": "checkpoint_299",
+  "mae_encoder": {
+    "knn_top1": 65.47770700636943,
+    "knn_top5": 93.70700636942675,
+    "linear_top1": 77.19745222929937,
+    "feature_std": 0.1557660847902298
+  }
+}

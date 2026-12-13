@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+accelerate
+safetensors
+tqdm
+matplotlib
+pillow
+scikit-learn
+wandb
+ipykernel
+transformers

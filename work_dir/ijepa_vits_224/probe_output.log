@@ -1,0 +1,5 @@
+Loading /content/work_dir/ijepa_vits_224/checkpoint_59/model.safetensors
+bank: 9469 train images | eval: 3925 val images | 10 classes
+I-JEPA target encoder  kNN top-1  55.18%  top-5  90.42%  | linear top-1  68.99%  | feature std 0.2421
+I-JEPA context encoder kNN top-1  56.76%  top-5  90.80%  | linear top-1  69.86%  | feature std 0.2378
+saved /content/work_dir/ijepa_vits_224/probe_results.json

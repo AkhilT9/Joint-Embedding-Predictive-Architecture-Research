@@ -1,0 +1,6 @@
+{
+  "init": "ijepa",
+  "final_val_top1": 82.24203821656052,
+  "best_val_top1": 82.36942675159236,
+  "epochs": 50
+}

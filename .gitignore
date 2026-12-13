@@ -1,0 +1,21 @@
+# Python virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets
+data/
+
+# Large model checkpoints, optimizer states & cached embedding indices (>100MB GitHub limit)
+*.safetensors
+*.bin
+*.pkl
+*.pt
+*.pth
+*.tar
+*.tgz
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db

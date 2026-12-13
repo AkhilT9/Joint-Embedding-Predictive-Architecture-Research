@@ -1,0 +1,21 @@
+{
+  "path_to_data": "/content/data/imagenette2-160",
+  "working_directory": "/content/work_dir",
+  "experiment_name": "mae_vits",
+  "epochs": 300,
+  "warmup_epochs": 15,
+  "batch_size": 256,
+  "start_lr": 0.0001,
+  "learning_rate": 0.0005,
+  "final_lr": 1e-06,
+  "weight_decay": 0.05,
+  "max_grad_norm": 1.0,
+  "img_size": 160,
+  "patch_size": 16,
+  "encoder_embed_dim": 384,
+  "encoder_depth": 12,
+  "encoder_num_heads": 6,
+  "mask_ratio": 0.75,
+  "save_interval": 25,
+  "num_workers": 2
+}
